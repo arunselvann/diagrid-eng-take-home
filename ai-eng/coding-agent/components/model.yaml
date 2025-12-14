@@ -3,7 +3,7 @@ kind: Component
 metadata:
   name: ollama
 spec:
-  type: conversation.openai
+  type: conversation.ollama
   metadata:
   - name: key
     value: 'ollama'
